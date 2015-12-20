@@ -4,7 +4,7 @@ The launcher project is intended to be a simple way to get the program running.
 
 ### For Developers
 
-This project contains only the program.cs for the application. It uses the common project in order to use reflection to get an instance of the form, and to get the path of the string
+This project contains only the program.cs for the application. It uses the common project in order to use reflection to get an instance of the form, and to get the path of the string from the settings file using the keyword `Loader`.
 
 ### Troubleshooting
 
