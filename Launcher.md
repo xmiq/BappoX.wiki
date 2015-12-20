@@ -11,7 +11,7 @@ This project contains only the program.cs for the application. It uses the commo
 IO Error:
 
 The following files are required in the root of the directory (same as the program):
-* settings.ini (location of the plugins)
+* [settings.ini](https://github.com/xmiq/BappoX/blob/master/BappoX/PluginManager/settings.ini) (location of the plugins)
 * interfaces.dll (ties all the components together)
 
 If both of the files are there, ensure that settings.ini is [formatted correctly](https://github.com/xmiq/BappoX/wiki/The-Settings-File) and all of them components in it actually exist.
